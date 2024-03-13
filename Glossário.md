@@ -1,0 +1,8 @@
+# **Glossário**
+* **Check-In:** Processo de confirmação da presença ou entrada em um evento, muitas vezes feito apresentando um ingresso ou identificação.
+* **Reserva:** Ação de garantir um lugar ou ingresso para um evento futuro, geralmente sujeito a confirmação ou pagamento posterior.
+* **ID:** Abreviação de "Identificação", refere-se a qualquer documento ou informação que possa ser usada para verificar a identidade de alguém, como carteira de motorista, passaporte, etc.
+* **Código de barras:** Uma representação visual de dados que consiste em barras e espaços variados, usado para identificar produtos, documentos ou, no contexto de ingressos, para facilitar o check-in e controle de acesso.
+* **Ingresso eletrônico (e-ticket):** Um ingresso digital que é enviado eletronicamente para o comprador, geralmente por e-mail, e pode ser impresso ou exibido em um dispositivo móvel para admissão ao evento.
+* **Pré-venda:** Período de tempo antes da venda pública geral durante o qual os ingressos para um evento estão disponíveis para compra por um grupo específico de pessoas, como membros de um clube de fãs, assinantes de newsletters, etc.
+* **Taxa de conveniência:** Uma taxa cobrada pelo serviço de facilitar a compra de ingressos, geralmente online ou por telefone, além do preço do ingresso em si. Essa taxa pode incluir serviços de processamento, entrega eletrônica ou outros custos administrativos associados à compra de ingressos.
