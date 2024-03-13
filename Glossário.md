@@ -1,4 +1,4 @@
-# **Glossário**
+# **Termos Obscuros**
 * **Check-In:** Processo de confirmação da presença ou entrada em um evento, muitas vezes feito apresentando um ingresso ou identificação.
 * **Reserva:** Ação de garantir um lugar ou ingresso para um evento futuro, geralmente sujeito a confirmação ou pagamento posterior.
 * **ID:** Abreviação de "Identificação", refere-se a qualquer documento ou informação que possa ser usada para verificar a identidade de alguém, como carteira de motorista, passaporte, etc.
