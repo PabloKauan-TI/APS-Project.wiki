@@ -1,10 +1,10 @@
-# Casos de usos completos
+# Casos de uso completos
 
 ## Gerenciar Catálogo 
 
 **Sumário:** Este caso de uso descreve como o administrador pode gerenciar o catálogo de filmes no sistema. 
 
-**Ator Primário:** Administrador 
+**Ator Primário:** Administrador.
 
 **Precondições:**  
 O administrador está autenticado no sistema.\
@@ -16,10 +16,10 @@ O sistema exibe uma lista de opções de gerenciamento do catálogo, como adicio
 O administrador seleciona a opção desejada para gerenciar o catálogo.\
 O sistema processa as informações e atualiza o catálogo conforme as ações realizadas pelo administrador.
 
-**Fluxo de Exceção:**  
+**Fluxo de Exceção:** 
 Se o sistema encontrar algum problema ao processar as informações ou realizar as ações de gerenciamento do catálogo, será exibida uma mensagem de erro e o administrador será informado sobre o problema. 
 
-Pós-condições: O catálogo de filmes é gerenciado com sucesso pelo administrador, com adição, edição ou remoção de filmes conforme necessário. Em caso de problemas no gerenciamento do catálogo, o sistema fornece feedback apropriado ao administrador. 
+**Pós-condições:** O catálogo de filmes é gerenciado com sucesso pelo administrador, com adição, edição ou remoção de filmes conforme necessário. Em caso de problemas no gerenciamento do catálogo, o sistema fornece feedback apropriado ao administrador. 
 
 
 ## Registrar Evento 
