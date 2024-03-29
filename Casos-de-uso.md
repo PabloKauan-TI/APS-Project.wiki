@@ -386,3 +386,131 @@ O sistema exibe o relatório gerado para o financeiro, apresentando os dados de 
 Se o sistema encontrar algum problema ao gerar o relatório, como falta de dados ou erro de processamento, será exibida uma mensagem de erro e o financeiro será informado sobre o problema. 
 
 **Pós-condições:** O financeiro obtém com sucesso o relatório gerado, permitindo análise detalhada dos dados financeiros conforme necessário. Em caso de problemas na geração do relatório, o sistema fornece feedback apropriado ao financeiro. 
+
+
+***
+***
+# Casos de uso resumidos
+
+## Gerenciar Catálogo 
+
+**Sumário:**\
+Este caso de uso descreve como o administrador pode gerenciar o catálogo de filmes do sistema.\ 
+Como funcionalidade principal deste tópico, o administrador deve acessar a funcionalidade de gerenciar catálogo no sistema. Logo em seguida o sistema exibe uma lista de opções para o gerenciamento do catálogo, como adicionar novo filme, editar filme, ou remover filme. O sistema irá atualizar as informações e exibir um novo catálogo conforme o administrador pediu.\ 
+Caso o sistema apresente problemas ao processar informações ou realizar alguma ação no gerenciamento do catálogo, o próprio sistema irá apresentar uma mensagem de erro para o administrador informando o problema. Caso não ocorra nenhum problema, as alterações serão feitas e o usuário terá acesso quando consultar o catálogo. 
+
+
+## Registrar Evento 
+
+**Sumário:**\
+Este caso de uso descreve como o administrador pode registrar um novo evento especial no sistema do cinema.\
+Para executar esta funcionalidade o administrador deve acessar a parte de registro de eventos no sistema, ao acessar a ferramenta o sistema irá exibir um formulário de registro de evento, solicitando informações sobre o evento, como título, data, local, descrição, e etc. O administrador deverá preencher o formulário com as informações do evento, logo sem seguida o sistema pedirá para o administrador confirmar o registro do evento, e logo após confirmado o sistema irá processar as informações e registrar o evento no sistema.\
+Caso ocorra algum erro, o sistema irá exibir uma mensagem informando o erro para o administrador. Caso ocorra tudo certo será registrado no sistema. 
+
+
+## Visualizar Relatórios 
+
+**Sumário:** 
+Este caso de uso descreve como um Administrador pode visualizar os relatórios financeiros gerados pelo financeiro do cinema.\
+O Administrador deve acessar a funcionalidade de visualização de relatórios financeiros no sistema,  logo aós acessar o sistema irá exibir uma lista de relatórios financeiros disponíveis permitindo o Administrador navegar entre diferentes relatórios, após isso o administrador poderá selecionar o relatório específico que deseja visualizar. Após selecionar o relatório, o sistema irá exibi-lo na tela, mostrando os dados financeiros que contém no relatório.\
+Caso haja algum erro ao gerar ou exibir um relatório, o Administrador será informado sobre tal erro a partir de uma mensagem. Caso contrario, o administrador terá acesso ao relatório desejado. 
+
+ 
+## Controlar Estoque de Ingressos 
+
+**Sumário:**\
+Este caso descreve como um Administrador pode controlar o estoque de ingressos disponíveis no sistema do cinema.\
+O administrador deve acessar a funcionalidade de controle de estoque de ingressos no sistema.\
+Logo após isso o sistema irá exibir uma lista de sessões de filmes agendadas, juntamente com o numero de ingressos disponíveis e vendidos para cada sessão. O administrador poderá optar por visualizar, adicionar ou remover ingressos. O sistema irá exibir atualizações de estoque de ingressos após qualquer adição ou remoção de ingressos.\
+Caso encontre algum problema o sistema irá informar através de mensagens de erro e o administrador será avisado. Caso contrario as atualizações feitas pelo administrador serão processadas. 
+
+ 
+
+## Logar 
+
+**Sumário:**
+Este caso de uso descreve como um cliente pode realizar o login no sistema, enquanto o administrador está disponível para suporte adicional ou para acessar funcionalidades administrativas, e um financeiro pode acessar funcionalidades relacionadas à gestão financeira.\
+
+**Cliente:** o cliente deverá acessar a página de login do sistema, logo em seguida insira nome de usuário e senha nos campos apropriados. Logos aós o sistema irá validar as credenciais do cliente. Logo após a verificação o cliente poderá tentar fazer o login novamente ou solicitar a redefinição de senha, caso necessário.\
+**Administrador:** o Administrador deverá acessar a página de login do sistema, logo em seguida insira nome de usuário e senha nos campos apropriados. Logos aós o sistema irá validar as credenciais do Administrador. Logo após a verificação o Administrador poderá tentar fazer o login novamente ou solicitar a redefinição de senha, caso necessário.\ 
+**Financeiro:** o financeiro deverá acessar a página de login do sistema, logo em seguida insira nome de usuário e senha nos campos apropriados. Logos aós o sistema irá validar as credenciais do financeiro. Logo após a verificação o financeiro poderá tentar fazer o login novamente ou solicitar a redefinição de senha, caso necessário.\
+Caso ocorra algum erro, o sistema irá avisar através de uma mensagem de erro. Caso contrario o login será efetuado. 
+
+
+## Cadastrar 
+
+**Sumário:**\
+Este caso de uso descreve como um cliente pode realizar o cadastro no sistema, enquanto o administrador está disponível para suporte adicional ou para acessar funcionalidades administrativas, e um financeiro pode acessar funcionalidades relacionadas à gestão financeira.
+
+**Cliente:** o cliente acessa a página de cadastro do sistema, logo em seguida o cliente deve preencher o formulário com suas informações pessoais. O sistema irá validar os dados inseridos pelo cliente. O sistema autentica automaticamente o cliente e redireciona para a página inicial do cliente. 
+**Administrador:** o Administrador acessa a página de cadastro do sistema, logo em seguida o Administrador deve preencher o formulário com suas informações pessoais. O sistema irá validar os dados inseridos pelo Administrador. O sistema autentica automaticamente o Administrador e redireciona para a página inicial do Administrador. 
+**Financeiro:** o financeiro acessa a página de cadastro do sistema, logo em seguida o financeiro deve preencher o formulário com suas informações pessoais. O sistema irá validar os dados inseridos pelo financeiro. O sistema autentica automaticamente o financeiro e redireciona para a página inicial do financeiro.\
+Caso ocorra algum erro, o sistema irá avisar através de uma mensagem de erro, caso contrário o cadastro será efetuado.
+
+
+## Acessar Catálogo 
+
+**Sumário:**\
+Este caso de uso descreve como um cliente pode acessar o catálogo de filmes disponíveis no sistema, enquanto o administrador está disponível para oferecer suporte adicional ou acessar funcionalidades administrativas relacionadas ao catálogo. 
+
+**Cliente:** o cliente acessa a página principal do sistema após o login. Logo após o cliente deverá seleciona a opção "Catálogo" ou "Filmes" no menu de navegação.\ 
+O sistema exibe uma lista de filmes disponíveis no catálogo. O cliente pode percorrer a lista de filmes, visualizar detalhes de cada filme e decidir quais filmes deseja assistir.\ 
+Se o cliente decidir assistir a um filme específico, ele pode selecionar o filme para obter mais informações ou reservar ingressos, se disponíveis.\ 
+O sistema redireciona o cliente para a página de detalhes do filme, onde ele pode visualizar informações adicionais, como horários de exibição, disponibilidade de ingressos e trailers.\ 
+Se o cliente optar por reservar ingressos para o filme, ele pode selecionar a opção apropriada e seguir as instruções fornecidas pelo sistema para concluir a reserva.\ 
+**Administrador:** durante o processo de acesso ao catálogo, o sistema detecta que um administrador está tentando acessar a página do catálogo. O administrador acessa a página do catálogo do sistema.\
+O sistema exibe a lista completa de filmes disponíveis no catálogo, incluindo informações detalhadas sobre cada filme.\
+O administrador pode visualizar, editar ou adicionar novos filmes ao catálogo, conforme necessário, utilizando as funcionalidades administrativas disponíveis.\
+Após realizar as alterações desejadas, o administrador pode sair da interface de administração e retornar à visualização padrão do catálogo.\
+Caso ocorra algum erro, o sistema avisará por menagens de erro, caso contrário o catálogo será mostrado normalmente. 
+
+
+## Visualizar Sinopse 
+
+**Sumário:**\
+Este caso de uso descreve como um cliente pode visualizar a sinopse de um filme no sistema, enquanto o administrador está disponível para suporte adicional.\
+
+**Cliente:** o cliente acessa a pagina principal do sistema após o login. Logo após isso o cliente poderá navegar até a seção de catálogo ou pesquisar pelo filme desejado, podendo selecionar o filme desejado para visualizar a sinopse.\ 
+**Administrador:** durante o processo de visualização de filmes, o administrador acessa a página de detalhes do filme.\ 
+O sistema exibe informações detalhadas sobre o filme, incluindo título, gênero, classificação, horários de exibição e sinopse. O administrador lê a sinopse do filme e tem a opção de modificá-la.\
+Caso o filme não esteja disponível no catálogo ou se ocorrer algum tipo de erro ao acessar informações do filme, o sistema irá exibir uma mensagem informando o erro.
+ 
+
+## Ver Carrinho 
+
+**Sumário:**\
+Este caso de uso descreve como um cliente pode visualizar e gerenciar os itens em seu carrinho de compras no sistema.\
+O cliente acessar a página principal do sistema após o login, caso deseja reservar uma seção o cliente poderá selecionar sua cadeira e comprar o ingresso, para realizar a compra o cliente adicionará o item ao carrinho, no carrinho, irá ser exibido o preço do ingresso, nome do filme. Tendo também  as opções de remover e adicionar outros itens caso deseje.\
+Caso ocorra qualquer tipo de erro o sistema irá exibir uma mensagem informando o erro. 
+
+
+## Realizar Pagamento 
+
+**Sumário:**\
+Este caso de uso descreve como um cliente pode realizar o pagamento de sua compra no sistema, tendo as opções de pagamento por PIX, cartão de crédito/débito ou boleto bancário.\
+O cliente após adicionar o os itens pode acessar a aba de pagamento, onde o sistema irá exibir em detalhes as formas de pagamento disponíveis, além de informar valor, opções de parcelamento. Ficando a critério do cliente escolher como deseja efetuar o pagamento e a forma.\
+Caso ocorra algum erro na transação, o sistema irá informar o cliente. 
+
+ 
+## Gerenciar gastos 
+
+**Sumário:**\
+Este caso de uso descreve como o ator financeiro pode gerenciar os gastos do sistema, tendo as opções de adicionar prejuízos e remover prejuízos.\
+O financeiro poderá acessar a funcionalidade de gerenciamento de gastos no sistema. O sistema possui funcionalidades de exibir os gastos atuais, incluindo o lucro e o prejuízo. O financeiro poderá selecionar a opção que deseja alterar, como atualizar dados de lucro ou prejuízo.\
+Em caso de ocorrer algum erro, o sistema irá exibir uma mensagem na tela exibindo o erro. 
+ 
+
+## Visualizar Dashboard 
+
+**Sumário:**\
+Este caso de uso descreve como o financeiro pode visualizar o dashboard do sistema, que fornece uma visão geral dos dados financeiros e estatísticas relevantes.\
+O financeiro acessa a funcionalidade de visualização de dashboard, logo em seguida o sistema gera e exibe a o dashboard, contendo diversos gráficos, tabelas e métrica sobre as finanças do sistema. O financeiro poderá interagir e atualizar os dados do dashboard de acordo com os dados apurados.\
+Caso haja algum erro na geração ou exibição do dashboard, o sistema avisará. 
+ 
+
+## Gerar relatório 
+
+**Sumário:**\
+ Este caso de uso descreve como o financeiro pode gerar um relatório específico no sistema para analisar dados financeiros e estatísticas relevantes.\
+O financeiro acessa a funcionalidade de geração de relatório no sistema. O sistema exibe uma lista de opções de relatórios disponíveis para escolher, caso algum relatório seja selecionado o sistema irá pedir que especifique o parâmetro do relatório, como período de tempo, categorias específicas e etc. O financeiro deve informar todos esses dados ao sistema, e logo em seguida o relatório será gerado.\
+Caso ocorra algum erro, o sistema avisará através de uma mensagem de erro. 
