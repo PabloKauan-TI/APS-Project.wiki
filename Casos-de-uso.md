@@ -89,7 +89,7 @@ Se o sistema encontrar algum problema ao processar as informações ou realizar 
 **Pós-condições:** O estoque de ingressos é controlado com sucesso pelo administrador, com adição, remoção ou atualização de ingressos conforme necessário. Em caso de problemas no controle de estoque de ingressos, o sistema fornece feedback apropriado ao administrador. 
 
 
-## Logar 
+## Logar UC004
 
 **Sumário:** Este caso de uso descreve como um cliente pode realizar o login no sistema, enquanto o administrador está disponível para suporte adicional ou para acessar funcionalidades administrativas, e um financeiro pode acessar funcionalidades relacionadas à gestão financeira. 
 
@@ -128,7 +128,7 @@ Se ocorrer um erro durante o processo de autenticação, o sistema exibirá uma 
 **Pós-condições:** O usuário é autenticado com sucesso no sistema e pode acessar as funcionalidades correspondentes ao seu papel. Em caso de falha na autenticação, o sistema fornece feedback apropriado para o cliente ou administrador. 
 
 
-## Cadastrar 
+## Cadastrar UC003
 
 **Sumário:** Este caso de uso descreve como um cliente pode se cadastrar no sistema, enquanto o administrador está disponível para oferecer suporte adicional ou acessar funcionalidades administrativas relacionadas aos registros de usuários, e um financeiro pode realizar ações específicas relacionadas ao cadastro de clientes. 
 
@@ -166,7 +166,7 @@ Se ocorrer um erro durante o processo de autenticação, o sistema exibirá uma 
 
 **Pós-condições:** O novo usuário é cadastrado com sucesso no sistema e pode acessar as funcionalidades disponíveis para usuários registrados. Em caso de falha no cadastro, o sistema fornece feedback apropriado para o cliente ou administrador. 
 
-## Acessar Catálogo 
+## Acessar Catálogo UC001
 
 **Sumário:** Este caso de uso descreve como um cliente pode acessar o catálogo de filmes disponíveis no sistema, enquanto o administrador está disponível para oferecer suporte adicional ou acessar funcionalidades administrativas relacionadas ao catálogo. 
 
@@ -200,7 +200,7 @@ Se não houver filmes disponíveis no catálogo ou se ocorrer um erro ao acessar
 **Pós-condições:** O cliente pode acessar e navegar pelo catálogo de filmes disponíveis no sistema e o administrador pode visualizar e gerenciar o catálogo de filmes, adicionando, editando ou removendo filmes conforme necessário. 
 
 
-## Visualizar Sinopse 
+## Visualizar Sinopse UC002
 
 **Sumário:** Este caso de uso descreve como um cliente pode visualizar a sinopse de um filme no sistema, enquanto o administrador está disponível para suporte adicional. 
 
