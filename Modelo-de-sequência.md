@@ -1,1 +1,3 @@
 ![image](https://github.com/PabloKauan-TI/APS-Project/assets/123259319/5310fba9-7d01-4032-b50b-d4d79fa3cc63)
+### Gerar Relatório
+![WhatsApp Image 2024-04-09 at 22 21 17](https://github.com/PabloKauan-TI/APS-Project/assets/123259319/78ab7aa4-fb27-48e0-929e-185d603a5b61)
